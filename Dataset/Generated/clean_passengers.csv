@@ -1,0 +1,11 @@
+passenger_id,first_name,last_name,gender,date_of_birth,nationality,email,phone,loyalty_tier_id
+1,John,Smith,Male,1982-05-12,United Kingdom,john.smith@email.com,7000000001,3
+2,Emma,Johnson,Female,1991-09-18,United Kingdom,emma.johnson@email.com,7000000002,2
+3,Michael,Brown,Male,1978-03-08,USA,michael.brown@email.com,7000000003,4
+4,Sophia,Taylor,Female,1996-11-25,Canada,sophia.taylor@email.com,7000000004,1
+5,Liam,Wilson,Male,1987-01-15,Australia,liam.wilson@email.com,7000000005,3
+6,Olivia,Davis,Female,1992-07-30,Ireland,olivia.davis@email.com,7000000006,2
+7,Noah,Martinez,Male,1985-04-19,Spain,noah.martinez@email.com,7000000007,1
+8,Ava,Thomas,Female,1998-12-03,Germany,ava.thomas@email.com,7000000008,3
+9,James,Anderson,Male,1976-06-21,Norway,james.anderson@email.com,7000000009,4
+10,Isabella,Moore,Female,1994-10-10,Portugal,isabella.moore@email.com,7000000010,2

@@ -1,0 +1,5 @@
+ship_id,ship_name,ship_class_id,capacity,crew_capacity,launch_year,gross_tonnage
+1,"Atlantic Majesty",1,3200,1200,2019,145000
+2,"Ocean Serenity",1,2800,1050,2018,132000
+3,"Northern Explorer",2,1800,750,2021,98000
+4,"Royal Horizon",3,2200,900,2022,118000

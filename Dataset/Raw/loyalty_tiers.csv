@@ -1,0 +1,5 @@
+loyalty_tier_id,tier_name,minimum_points
+1,Bronze,0
+2,Silver,1000
+3,Gold,5000
+4,Platinum,10000

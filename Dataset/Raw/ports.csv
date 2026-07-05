@@ -1,0 +1,9 @@
+port_id,port_name,country,region
+1,Southampton,"United Kingdom",Europe
+2,Barcelona,Spain,Europe
+3,Rome,Italy,Europe
+4,Bergen,Norway,Europe
+5,Lisbon,Portugal,Europe
+6,Miami,USA,"North America"
+7,Nassau,Bahamas,Caribbean
+8,Reykjavik,Iceland,Europe

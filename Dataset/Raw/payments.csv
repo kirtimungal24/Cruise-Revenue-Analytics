@@ -1,0 +1,11 @@
+payment_id,booking_id,payment_date,payment_amount,payment_method,payment_status
+1,1,2024-11-10,1800.00,"Credit Card",Paid
+2,2,2024-12-05,1200.00,"Debit Card",Paid
+3,3,2025-01-01,3500.00,"Bank Transfer",Paid
+4,4,2025-02-01,800.00,"Credit Card",Refunded
+5,5,2025-03-01,1800.00,"Credit Card",Paid
+6,6,2024-11-15,1200.00,PayPal,Paid
+7,7,2024-12-18,1800.00,"Debit Card",Paid
+8,8,2025-01-08,1800.00,"Credit Card",Paid
+9,9,2025-02-20,3500.00,"Bank Transfer",Paid
+10,10,2025-03-18,1200.00,"Credit Card",Paid

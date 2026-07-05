@@ -1,0 +1,5 @@
+cabin_category_id,category_name,max_occupancy
+1,Interior,2
+2,"Ocean View",2
+3,Balcony,3
+4,Suite,4
